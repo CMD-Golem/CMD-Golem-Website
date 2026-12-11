@@ -64,7 +64,7 @@ const pack_array = [{
 	}
 ]
 
-const non_solid_versions = [159, 158, 157, 154, 151, 150, 149, 141, 138, 133, 128, 122, 114, 112, 111];
+const non_solid_versions = [160, 159, 158, 157, 154, 151, 150, 149, 141, 138, 133, 128, 122, 114, 112, 111];
 
 async function getPreviewWarning() {
 	// https://github.com/CMD-Golem/CMD-Golem-Packs/issues/2
@@ -80,6 +80,7 @@ async function getPreviewWarning() {
 
 // pack versions name: "1.20 Preview", preview: true (also on pack_array)
 const version_id_array = [
+	{main: "26", sub: 4, dp: 129, rp: 104, id: 160, main_id: "r26", name: "26.4"},
 	{main: "26", sub: 3, dp: 121, rp: 97, id: 159, main_id: "r26", name: "26.3"},
 	{main: "26", sub: 2, dp: 107, rp: 88, id: 158, main_id: "r26", name: "26.2"},
 	{main: "26", sub: 1, dp: 101, rp: 84, id: 157, main_id: "r26", name: "26.1"},
@@ -262,7 +263,7 @@ function vposFrame() {
 	// powered by link
 	var link = document.createElement("a");
 	link.innerText = "Powered by payrexx";
-	link.href = "https://tabq.payrexx.com/de/vpos";
+	link.href = "https://tabq.payrexx.com/de/vpos?purpose=cmdgolem";
 	link.target = "_blank";
 
 	// create container
